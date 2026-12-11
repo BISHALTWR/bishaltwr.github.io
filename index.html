@@ -1,38 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Bishal Tiwari | Portfolio</title>
+    <title>Bishal Tiwari | A-Level Educator, Founder of MonkeyFace Learning &amp; MonkeyFace Notes</title>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Teacher and Quick Learner portfolio showcasing teaching experience and technical projects">
-    
+    <meta name="description" content="Bishal Tiwari — Computer Science &amp; Cambridge A-Level Mathematics (9709) educator in Kathmandu, Nepal. Founder of MonkeyFace Learning and creator of MonkeyFace Notes for CAIE A-Level tuition, study notes, and past-paper practice.">
+    <meta name="author" content="Bishal Tiwari">
+    <meta name="robots" content="index, follow">
+
     <!-- Open Graph / Facebook -->
     <meta property="og:locale" content="en_US">
-    <meta property="og:type" content="product">
-    <meta property="og:url" content="https://bishaltwr.github.io">
-    <meta property="og:title" content="Bishal Tiwari | Teacher | Portfolio">
-    <meta property="og:description" content="Teacher and Quick Learner portfolio showcasing teaching experience and technical projects">
-    <meta property="og:image" content="/images/bishal.png">
-    <meta property="og:image:secure_url" content="/images/bishal.png">
-    <meta property="og:site_name" content="Bishal Tiwari | Teacher | Portfolio">
-    
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://bishaltwr.com/">
+    <meta property="og:title" content="Bishal Tiwari | A-Level Educator, MonkeyFace Learning &amp; MonkeyFace Notes">
+    <meta property="og:description" content="Bishal Tiwari — Computer Science &amp; Cambridge A-Level Mathematics (9709) educator in Kathmandu. Founder of MonkeyFace Learning and MonkeyFace Notes.">
+    <meta property="og:image" content="https://bishaltwr.com/images/bishal.png">
+    <meta property="og:image:secure_url" content="https://bishaltwr.com/images/bishal.png">
+    <meta property="og:site_name" content="Bishal Tiwari | Portfolio">
+
     <!-- Twitter -->
-    <meta name="twitter:card" content="photo">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@bishaltwr">
-    <meta name="twitter:title" content="Bishal Tiwari | Teacher | Portfolio">
-    <meta name="twitter:description" content="Teacher and Quick Learner portfolio showcasing teaching experience and technical projects">
-    <meta name="twitter:image" content="/images/bishal.png">
-    <meta name="twitter:image:width" content="200">
-    <meta name="twitter:image:height" content="200">
-    
+    <meta name="twitter:title" content="Bishal Tiwari | A-Level Educator, MonkeyFace Learning &amp; MonkeyFace Notes">
+    <meta name="twitter:description" content="Computer Science &amp; CAIE A-Level Mathematics (9709) educator in Kathmandu. Founder of MonkeyFace Learning and MonkeyFace Notes.">
+    <meta name="twitter:image" content="https://bishaltwr.com/images/bishal.png">
+
     <!-- Keywords -->
-    <meta name="keywords" content="Bishal Tiwari, Teaching, A Level, Teacher, Physics, Computer Science, Mathematics, React, JavaScript, HTML, CSS">
-    <link href="https://bishaltwr.github.io" rel="canonical">
-    <!-- <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg"> -->
+    <meta name="keywords" content="Bishal Tiwari, bishaltwr, MonkeyFace Learning, MonkeyFace Notes, monkeyfacelearning, monkeyfacenotes, CAIE A-Level tuition Baneshwor Kathmandu, A-Level Mathematics 9709, A-Level Computer Science, A-Level Physics, Cambridge A-Level notes">
+    <link href="https://bishaltwr.com/" rel="canonical">
     <link rel="icon" type="image/png" href="/images/bishal.png">
+
+    <!-- Structured Data (Person, MonkeyFace Learning, MonkeyFace Notes) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://bishaltwr.com/#person",
+            "name": "Bishal Tiwari",
+            "alternateName": "bishaltwr",
+            "url": "https://bishaltwr.com/",
+            "image": "https://bishaltwr.com/images/bishal.png",
+            "jobTitle": "A-Level Mathematics & Computer Science Educator",
+            "description": "Computer Science Teacher, Cambridge A-Level Mathematics (9709) Tutor, and Founder of MonkeyFace Learning and MonkeyFace Notes in Kathmandu, Nepal.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Mid-Baneshwor, Kathmandu",
+              "addressCountry": "NP"
+            },
+            "worksFor": { "@id": "https://www.monkeyfacelearning.com/#organization" },
+            "knowsAbout": [
+              "Cambridge International A-Level Mathematics (9709)",
+              "A-Level Computer Science",
+              "A-Level Physics",
+              "Python",
+              "React",
+              "Machine Learning"
+            ],
+            "sameAs": [
+              "https://github.com/bishaltwr",
+              "https://www.linkedin.com/in/bishaltwr/",
+              "https://x.com/bishaltwr",
+              "https://www.youtube.com/@bishaltwr",
+              "https://www.monkeyfacelearning.com/",
+              "https://www.monkeyfacenotes.com/"
+            ]
+          },
+          {
+            "@type": "EducationalOrganization",
+            "@id": "https://www.monkeyfacelearning.com/#organization",
+            "name": "MonkeyFace Learning",
+            "url": "https://www.monkeyfacelearning.com/",
+            "description": "Cambridge International (CAIE) AS, A2, and Composite A-Level tuition in Baneshwor, Kathmandu, Nepal with small-group classes and topical past-paper drills.",
+            "founder": { "@id": "https://bishaltwr.com/#person" },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Baneshwor, Kathmandu",
+              "addressCountry": "NP"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.monkeyfacenotes.com/#website",
+            "name": "MonkeyFace Notes",
+            "url": "https://www.monkeyfacenotes.com/",
+            "description": "Free Cambridge A-Level study notes, practice papers, and syllabus resources for Mathematics, Computer Science, and Physics.",
+            "creator": { "@id": "https://bishaltwr.com/#person" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://bishaltwr.com/#website",
+            "name": "Bishal Tiwari | Portfolio",
+            "url": "https://bishaltwr.com/",
+            "author": { "@id": "https://bishaltwr.com/#person" }
+          }
+        ]
+      }
+    </script>
+
     <!-- Vite entry point -->
-    <script type="module" crossorigin src="/assets/index-CcEoqcNu.js"></script>
+    <script type="module" crossorigin src="/assets/index-CYcxdZuO.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-CocvsHs6.css">
   </head>
   <body>
