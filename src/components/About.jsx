@@ -27,6 +27,21 @@ const About = () => {
               <div className="service-content-box">
                 <h4 className="h4 service-item-title">{service.title}</h4>
                 <p className="service-item-text">{service.description}</p>
+                {service.url && (
+                  <a
+                    href={service.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-block',
+                      marginTop: '8px',
+                      color: 'var(--orange-yellow-crayola)',
+                      fontSize: 'var(--fs-7)',
+                    }}
+                  >
+                    {service.linkText || service.url} →
+                  </a>
+                )}
               </div>
             </li>
           ))}

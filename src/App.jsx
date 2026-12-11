@@ -3,11 +3,10 @@ import Sidebar from './components/Sidebar'
 import Navbar from './components/Navbar'
 import About from './components/About'
 import Resume from './components/Resume'
-import Projects from './components/Projects'
 import Blog from './components/Blog'
 import Contact from './components/Contact'
 import Courses from './components/Courses'
-import Videos from './components/Videos'
+// import Videos from './components/Videos'
 
 function App() {
   const [activePage, setActivePage] = useState('about')
@@ -27,10 +26,6 @@ function App() {
           <Resume />
         </article>
 
-        <article className={`portfolio ${activePage === 'portfolio' ? 'active' : ''}`}>
-          <Projects />
-        </article>
-
         <article className={`blog ${activePage === 'blog' ? 'active' : ''}`}>
           <Blog />
         </article>
@@ -39,9 +34,10 @@ function App() {
           <Courses />
         </article>
 
-        <article className={`videos ${activePage === 'videos' ? 'active' : ''}`}>
+        {/* Videos section hidden for now */}
+        {/* <article className={`videos ${activePage === 'videos' ? 'active' : ''}`}>
           <Videos />
-        </article>
+        </article> */}
 
         <article className={`contact ${activePage === 'contact' ? 'active' : ''}`}>
           <Contact />

@@ -4,29 +4,37 @@
       { "id": "about", "label": "About" },
       { "id": "resume", "label": "Resume" },
       { "id": "courses", "label": "Courses" },
-      { "id": "videos", "label": "Videos" },
       { "id": "contact", "label": "Contact" }
     ]
   },
   "about": {
     "about": {
-      "text": "I'm a Teacher and a Quick Learner.\n With enough preparation time, I can learn and teach anything."
+      "text": "I'm Bishal Tiwari — a Computer Science & Cambridge A-Level Educator, Software Developer, and Quick Learner based in Kathmandu, Nepal.\nFounder of MonkeyFace Learning (CAIE A-Level tuition in Baneshwor) and creator of MonkeyFace Notes (free A-Level revision notes, syllabus guides, and past-paper practice)."
     },
     "services": [
       {
-        "icon": "images/icon-teaching.svg",
-        "title": "Teaching",
-        "description": "Computer Science Teacher for Grade 9 and 10 at Phoenix School, Sanepa. Focus on fundamentals of programming and computer science concepts."
-      },
-      {
         "icon": "images/icon-tutoring.svg",
-        "title": "Tutoring",
-        "description": "Private tutor for A Level Computer Science, Mathematics, and Physics. Experienced in helping students achieve their academic goals."
+        "title": "MonkeyFace Learning",
+        "description": "Founder & A-Level Mathematics (9709) Tutor at MonkeyFace Learning in Baneshwor, Kathmandu — small-group CAIE AS, A2 & Composite tuition with past-paper mastery.",
+        "url": "https://www.monkeyfacelearning.com/",
+        "linkText": "Visit MonkeyFace Learning"
       },
       {
         "icon": "images/icon-learning.svg",
-        "title": "Learning",
-        "description": "Actively learning things."
+        "title": "MonkeyFace Notes",
+        "description": "Free Cambridge A-Level study notes, worked examples, and topical practice papers for Mathematics, Computer Science, and Physics.",
+        "url": "https://www.monkeyfacenotes.com/",
+        "linkText": "Explore MonkeyFace Notes"
+      },
+      {
+        "icon": "images/icon-teaching.svg",
+        "title": "Teaching",
+        "description": "Computer Science Teacher at Phoenix School, Sanepa, focusing on programming fundamentals and computer science concepts."
+      },
+      {
+        "icon": "images/icon-learning.svg",
+        "title": "Advanced Pure Mathematics & Statistics",
+        "description": "Exploring proof-based pure mathematics and statistical theory."
       }
     ],
     "softSkills": {
@@ -119,12 +127,20 @@
     ],
     "items": [
       {
-        "title": "A Levels Note Site",
+        "title": "MonkeyFace Learning",
         "category": "web development",
-        "description": "Site to host notes and test questions for my students",
+        "description": "CAIE AS, A2 & Composite A-Level tuition hub in Baneshwor, Kathmandu offering small-group classes, past-paper drills, and free demo bookings.",
+        "image": "images/summary_notes.png",
+        "technologies": ["HTML", "CSS", "JavaScript", "SEO"],
+        "url": "https://www.monkeyfacelearning.com/"
+      },
+      {
+        "title": "MonkeyFace Notes",
+        "category": "web development",
+        "description": "Free Cambridge A-Level study notes, practice papers, and syllabus resources for Computer Science, Mathematics, and Physics.",
         "image": "images/summary_notes.png",
         "technologies": ["HTML", "CSS", "JavaScript"],
-        "url": "https://www.monkeyfacenotes.com"
+        "url": "https://www.monkeyfacenotes.com/"
       },
       {
         "title": "Language Translator App",
@@ -183,11 +199,18 @@
       "title": "Experience",
       "items": [
         {
+          "title": "Founder & A-Level Mathematics (9709) Tutor",
+          "location": "Baneshwor, Kathmandu",
+          "institution": "MonkeyFace Learning & MonkeyFace Notes",
+          "year": "Present",
+          "description": "Teaching Cambridge International (CAIE) AS, A2 & Composite A-Level Mathematics (9709) and Computer Science with visual intuition, mark-scheme mastery, and free syllabus-aligned notes at monkeyfacenotes.com."
+        },
+        {
           "title": "Computer Science Teacher",
           "location": "Sanepa, Lalitpur",
           "institution": "Phoenix School",
           "year": "May, 2026 - Present",
-          "description": "Grade 4 - 10"
+          "description": "Programming fundamentals and computer science"
         },
         {
           "title": "Computer Science Tutor - A level",

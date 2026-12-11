@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { 
   IoMailOutline, 
   IoPhonePortraitOutline, 
-  IoCalendarOutline, 
   IoLocationOutline, 
   IoChevronDown, 
   IoLogoGithub, 
@@ -12,7 +11,7 @@ import {
 import { SiX } from 'react-icons/si';
 const userData = {
   name: "Bishal Tiwari",
-  role: "~Teacher",
+  role: "~Teacher/Tutor",
   avatar: "./images/bishal.png",
   contacts: [
     {
@@ -25,11 +24,6 @@ const userData = {
       icon: <IoPhonePortraitOutline />,
       title: "Phone",
       value: "+977 9808076305",
-    },
-    {
-      icon: <IoCalendarOutline />,
-      title: "Birthday",
-      value: "August 27, 1999"
     },
     {
       icon: <IoLocationOutline />,
